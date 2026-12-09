@@ -1,7 +1,8 @@
 Package: sorenR
 Title: Reference Maps with Certified Bounded Updates
 Version: 0.2.0
-Authors@R: person("R.", "Heller", email = "raban.heller@uni-ulm.de", role = c("aut", "cre", "cph"))
+Authors@R: person("R.", "Heller", email = "raban.heller@uni-ulm.de", role = c("aut", "cre", "cph"),
+      comment = c(affiliation = "Ulm University; Technische Universität Berlin; Charité – Universitätsmedizin Berlin"))
 Description: Fits Self-Organizing Representations with Evolving
     Neighborhoods (SOREN): a prototype codebook laid out by stress
     majorization, with a deterministic out-of-sample map in pure R. A fitted
