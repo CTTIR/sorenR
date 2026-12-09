@@ -32,3 +32,4 @@
 ^man/figures/logo-(light|mono|dark|symbol)\.
 ^man/figures/logo-with-name-mono\.
 ^man/figures/logo-with-name(-dark)?\.svg$
+^repo\.yml$
