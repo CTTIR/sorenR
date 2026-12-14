@@ -3,8 +3,7 @@ Title: Reference Maps with Certified Bounded Updates
 Version: 0.2.0
 Authors@R: c(
     person("R.", "Heller", , "raban.heller@uni-ulm.de", role = c("aut", "cre", "cph"),
-      comment = c(affiliation = "Ulm University")),
-    person("Lars", "Anderson", role = "aut")
+      comment = c(affiliation = "Ulm University"))
   )
 Description: Fits Self-Organizing Representations with Evolving
     Neighborhoods (SOREN): a prototype codebook laid out by stress
