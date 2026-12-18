@@ -37,9 +37,9 @@ knitr::opts_chunk$set(collapse = TRUE, comment = "#>")
 
 
 **Self-Organizing Representations with Evolving Neighborhoods** fits a
-low-dimensional reference map to which new batches can be added without
-altering the existing coordinates. The package is experimental; this example
-uses only synthetic data.
+low-dimensional reference map. When a new batch is added, the displacement of
+existing layout coordinates is bounded. The package is experimental; this
+example uses only synthetic data.
 
 ## Fit a map
 
