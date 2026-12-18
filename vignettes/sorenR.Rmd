@@ -37,9 +37,9 @@ knitr::opts_chunk$set(collapse = TRUE, comment = "#>")
 
 
 **Self-Organizing Representations with Evolving Neighborhoods** fits a
-low-dimensional reference map that can take new batches without its existing
-coordinates drifting. The package is experimental; this example uses only
-synthetic data.
+low-dimensional reference map to which new batches can be added without
+altering the existing coordinates. The package is experimental; this example
+uses only synthetic data.
 
 ## Fit a map
 
@@ -103,9 +103,9 @@ identical(soren_transform(same, x), soren_transform(model, x))
 
 ## Update with a new population
 
-Observations beyond the fitted range are flagged. Where enough of them lie close
-together, prototypes are appended; existing prototypes are untouched and their
-layout coordinates stay within the lifetime radius.
+Observations beyond the fitted range are flagged. Where a sufficient number
+lie close together, prototypes are appended. Existing prototypes remain
+unchanged and their layout coordinates stay within the lifetime radius.
 
 ```{r update-growth}
 t_far <- runif(60, 5 * pi, 5.5 * pi)
@@ -150,9 +150,9 @@ identical(soren_transform(grown, x, reference = "origin"),
 
 ## Audit neighbourhoods
 
-The bound is about stability, not about quality. To check how well the map keeps
-neighbourhoods, compare query-to-reference neighbours in the standardised input
-and in the embedding on data that was not used for fitting.
+The bound is about stability, not about quality. To assess neighbourhood
+preservation, compare query-to-reference neighbours in the standardised input
+and in the embedding, using data excluded from fitting.
 
 ```{r neighborhood-audit}
 t_q <- runif(40, 0, 4 * pi); t_r <- runif(200, 0, 4 * pi)
